@@ -1,0 +1,9 @@
+<h2>Your Complaints</h2>
+<ul>
+{% for c in data %}
+    <li>{{ c[0] }} — {{ c[1] }}</li>
+{% endfor %}
+</ul>
+
+<a href="/add">Add New</a> |
+<a href="/logout">Logout</a>

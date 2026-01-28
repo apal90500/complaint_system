@@ -1,0 +1,13 @@
+<h2>Admin Panel</h2>
+
+<ul>
+{% for c in data %}
+    <li>
+        {{ c[0] }} | {{ c[1] }} | {{ c[2] }} | {{ c[3] }}
+        <form method="post" style="display:inline">
+            <input type="hidden" name="id" value="{{ c[0] }}">
+            <button>Solve</button>
+        </form>
+    </li>
+{% endfor %}
+</ul>
